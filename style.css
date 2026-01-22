@@ -5,6 +5,9 @@
 body{
     background-color: black;
 }
+html, body {
+    overflow-x: hidden;
+}
 .main{
     background-image: url(assets/images/backgroundimage.jpg) ;
     height:700px;

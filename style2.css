@@ -95,6 +95,7 @@
         display: flex;
         width: 80vw;
         margin: auto;
+        display: block;
     }
     
     .end-btn{
@@ -102,8 +103,8 @@
     }
     .faqbox
 {
-    max-width: 80vw;
-    margin: auto;
+    max-width: 100%;
+    margin: 10px;
 }
 .question h3
 {
@@ -133,8 +134,8 @@
     }
     .faqbox
 {
-    max-width: 80vw;
-    margin: auto;
+    max-width: 100%;
+    margin: 10px;
 }
 .third video{
     width: 250px;
@@ -166,9 +167,8 @@ nav{
 }
 .faqbox
 {
-    max-width: 80vw;
-    margin: auto;
+    max-width: 100%;
+    margin: 10px;
 }
 
 }
-
